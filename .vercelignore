@@ -1,0 +1,15 @@
+build-tools
+node_modules
+.github
+*.md
+background Image.png
+hero-bg.png
+tile image (1).png
+tile image (2).png
+tile image (3).png
+tile image (4).png
+tile-about.png
+tile-blogs.png
+tile-home.png
+tile-join.png
+logo.jpg

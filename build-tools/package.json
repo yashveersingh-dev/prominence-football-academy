@@ -1,0 +1,15 @@
+{
+  "name": "pfa-build-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Image optimization & asset pipeline for Prominence Football Academy",
+  "type": "module",
+  "scripts": {
+    "images": "node optimize-images.mjs",
+    "favicons": "node favicons.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.1.0",
+    "sharp": "^0.33.5"
+  }
+}

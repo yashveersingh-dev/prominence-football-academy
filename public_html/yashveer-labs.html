@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yashveer Labs | Founded by Yashveer Singh</title>
+<meta name="description" content="Yashveer Labs, the software studio founded by Yashveer Singh, designed and engineered the Prominence Football Academy website — built for accessibility, strong Core Web Vitals, mobile performance, structured data and long-term maintainability.">
+<meta name="theme-color" content="#0D1B4C">
+<meta name="author" content="Yashveer Singh">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://prominencefa.in/yashveer-labs.html">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Prominence Football Academy">
+<meta property="og:title" content="Yashveer Labs | Founded by Yashveer Singh">
+<meta property="og:description" content="Yashveer Labs, the software studio founded by Yashveer Singh, designed and engineered the Prominence Football Academy website — built for accessibility, Core Web Vitals, mobile performance and long-term maintainability.">
+<meta property="og:url" content="https://prominencefa.in/yashveer-labs.html">
+<meta property="og:image" content="https://prominencefa.in/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yashveer Labs | Founded by Yashveer Singh">
+<meta name="twitter:description" content="The software studio founded by Yashveer Singh — how this website was designed and engineered.">
+<meta name="twitter:image" content="https://prominencefa.in/assets/img/og-image.jpg">
+
+<!-- Icons & manifest -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/oswald-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{if(sessionStorage.getItem('pfa-nav'))d.classList.add('is-entering');}catch(e){}})();</script>
+
+<style>
+  /* Page-scoped: text-only credit hero (no photography, per design brief) */
+  .credit-hero {
+    position: relative; isolation: isolate; color: var(--ivory);
+    padding-top: calc(var(--nav-h) + clamp(3.5rem, 8vw, 7rem));
+    padding-bottom: clamp(3rem, 7vw, 5.5rem);
+    background: radial-gradient(80% 60% at 50% -10%, rgba(74,168,255,.16), transparent 60%), linear-gradient(165deg, var(--navy), var(--navy-deep));
+  }
+  .credit-hero h1 { color: var(--white); margin-bottom: 1.3rem; }
+  .credit-hero__intro { max-width: 62ch; font-size: var(--fs-lead); color: color-mix(in srgb, var(--ivory) 92%, transparent); line-height: 1.6; }
+  .credit-hero__meta { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin-top: 1.8rem; font-size: var(--fs-xs); letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--ice) 78%, transparent); }
+  .credit-prose { max-width: 68ch; }
+  .credit-prose p { margin-bottom: 1.15rem; color: var(--text); }
+  .credit-prose p:last-child { margin-bottom: 0; }
+  .credit-prose ul { list-style: none; margin: 1.15rem 0; padding: 0; }
+  .credit-prose li { position: relative; padding-left: 1.5rem; margin-bottom: .6rem; line-height: 1.6; }
+  .credit-prose li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-deep); }
+  .credit-section + .credit-section { border-top: 1px solid var(--line-soft); }
+  .credit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 2.2rem 2.5rem; max-width: 980px; }
+  .credit-grid h3 { font-size: 1.05rem; margin-bottom: .5rem; color: var(--heading); }
+  .credit-grid p { color: var(--muted); font-size: var(--fs-sm); line-height: 1.6; margin: 0; }
+  .credit-profiles { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1.6rem; }
+  .credit-profiles a {
+    display: inline-flex; align-items: center; gap: .5rem; padding: .75rem 1.3rem;
+    border: 1.5px solid var(--line-strong); border-radius: var(--r-pill);
+    font-family: var(--font-display); font-size: .92rem; letter-spacing: .02em; color: var(--heading);
+    transition: background var(--dur-xs) var(--ease), color var(--dur-xs) var(--ease), border-color var(--dur-xs) var(--ease);
+  }
+  .credit-profiles a:hover { background: var(--navy); color: var(--ivory); border-color: var(--navy); }
+</style>
+
+<!-- Structured data: Person, Organization, WebSite, ProfilePage/WebPage, BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yashveerlabs.com/#person",
+      "name": "Yashveer Singh",
+      "alternateName": "Yashveer Labs",
+      "jobTitle": "Founder & Software Engineer",
+      "description": "Software engineer and founder of Yashveer Labs, specializing in full stack web development, AI-powered applications and technical SEO for small businesses.",
+      "url": "https://yashveerlabs.com",
+      "worksFor": { "@id": "https://yashveerlabs.com/#organization" },
+      "knowsAbout": ["Software Engineering", "Web Development", "Next.js", "React", "AI Automation", "Technical SEO", "UI/UX Engineering"],
+      "sameAs": [
+        "https://linkedin.com/in/yashveerlabs",
+        "https://github.com/yashveerlabs",
+        "https://youtube.com/@yashveerlabs",
+        "https://instagram.com/yashveerlabs",
+        "https://x.com/yashveerlabs",
+        "https://yashveerlabs.com"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://yashveerlabs.com/#organization",
+      "name": "Yashveer Labs",
+      "url": "https://yashveerlabs.com",
+      "founder": { "@id": "https://yashveerlabs.com/#person" },
+      "description": "Yashveer Labs is a software engineering studio building websites, web applications and AI-powered products with an emphasis on performance, accessibility and long-term maintainability.",
+      "sameAs": [
+        "https://linkedin.com/in/yashveerlabs",
+        "https://github.com/yashveerlabs",
+        "https://youtube.com/@yashveerlabs",
+        "https://instagram.com/yashveerlabs",
+        "https://x.com/yashveerlabs"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yashveerlabs.com/#website",
+      "url": "https://yashveerlabs.com",
+      "name": "Yashveer Labs",
+      "publisher": { "@id": "https://yashveerlabs.com/#organization" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prominencefa.in/#website",
+      "url": "https://prominencefa.in/",
+      "name": "Prominence Football Academy"
+    },
+    {
+      "@type": ["WebPage", "ProfilePage"],
+      "@id": "https://prominencefa.in/yashveer-labs.html#webpage",
+      "url": "https://prominencefa.in/yashveer-labs.html",
+      "name": "Yashveer Labs | Founded by Yashveer Singh",
+      "description": "Yashveer Labs, the software studio founded by Yashveer Singh, designed and engineered the Prominence Football Academy website.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://prominencefa.in/#website" },
+      "about": { "@id": "https://yashveerlabs.com/#person" },
+      "mainEntity": { "@id": "https://yashveerlabs.com/#person" },
+      "author": { "@id": "https://yashveerlabs.com/#organization" },
+      "creator": { "@id": "https://yashveerlabs.com/#organization" },
+      "publisher": { "@id": "https://yashveerlabs.com/#organization" },
+      "breadcrumb": { "@id": "https://prominencefa.in/yashveer-labs.html#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://prominencefa.in/yashveer-labs.html#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://prominencefa.in/"},
+        {"@type": "ListItem", "position": 2, "name": "Yashveer Labs", "item": "https://prominencefa.in/yashveer-labs.html"}
+      ]
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Who designed and built this website?", "acceptedAnswer": {"@type": "Answer", "text": "This website was designed and developed by Yashveer Labs, a software engineering studio founded by Yashveer Singh. The academy's team supplied the content, photography and brand direction; Yashveer Labs handled the design system, front-end engineering, performance work and technical SEO."}},
+    {"@type": "Question", "name": "What is Yashveer Labs?", "acceptedAnswer": {"@type": "Answer", "text": "Yashveer Labs is a software engineering studio that builds websites, web applications and AI-powered products for small businesses, founders and teams. The work spans front-end engineering, full stack development, performance optimization and technical SEO."}},
+    {"@type": "Question", "name": "What technology was this site built with?", "acceptedAnswer": {"@type": "Answer", "text": "This particular site is hand-written HTML, CSS and vanilla JavaScript with no front-end framework, paired with a custom Node and Python asset pipeline for responsive image and font generation. Other Yashveer Labs projects use React, Next.js or other stacks depending on what the project actually needs."}},
+    {"@type": "Question", "name": "Is Yashveer Labs available for new projects?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Yashveer Labs takes on a limited number of web development, AI application and technical SEO projects at a time. Details and contact information are available at yashveerlabs.com and through the professional profiles linked on this page."}},
+    {"@type": "Question", "name": "Does Yashveer Labs only build sports or academy websites?", "acceptedAnswer": {"@type": "Answer", "text": "No. This project happens to be a youth football academy, but Yashveer Labs works across industries — local businesses, education, health and wellness, professional services and early-stage software products among them."}},
+    {"@type": "Question", "name": "Why is there a dedicated Yashveer Labs page instead of just a footer line?", "acceptedAnswer": {"@type": "Answer", "text": "A footer line alone can't explain how a site was actually built, what standards it was held to, or who stands behind it. This page exists so that anyone curious — a visitor, another developer, or a future client — can see the real reasoning and craftsmanship behind the build, not just a name."}}
+  ]
+}
+</script>
+</head>
+<body data-page="yashveer-labs">
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <img class="preloader__crest" src="assets/img/logo.webp" alt="" width="76" height="76">
+    <span class="preloader__word">Prominence</span>
+    <span class="preloader__bar"><i></i></span>
+  </div>
+</div>
+<div class="transition-curtain" id="curtain" aria-hidden="true"><img class="transition-curtain__crest" src="assets/img/logo.webp" alt="" width="64" height="64"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="header header--over-hero" id="header">
+  <div class="container container--wide header__inner">
+    <a href="index.html" class="brand" aria-label="Prominence Football Academy — home">
+      <img class="brand__crest" src="assets/img/logo.webp" alt="" width="46" height="46">
+      <span class="brand__text"><span class="brand__name">Prominence</span><span class="brand__sub">Football Academy</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="programs.html">Programs</a></li>
+        <li><a class="nav__link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav__cta"><a href="contact.html" class="btn btn--gold">Book Free Trial</a></div>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span class="nav-toggle__bars"><span></span><span></span><span></span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <ul class="mobile-menu__list">
+    <li><a class="mobile-menu__link" href="index.html"><span class="idx">01</span> Home</a></li>
+    <li><a class="mobile-menu__link" href="about.html"><span class="idx">02</span> About</a></li>
+    <li><a class="mobile-menu__link" href="programs.html"><span class="idx">03</span> Programs</a></li>
+    <li><a class="mobile-menu__link" href="contact.html"><span class="idx">04</span> Contact</a></li>
+  </ul>
+  <div class="mobile-menu__foot">
+    <a href="contact.html" class="btn btn--gold btn--block">Book Free Trial</a>
+    <a href="tel:+919599208864">+91 95992 08864</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ==================================================== CREDIT HERO -->
+  <section class="credit-hero">
+    <div class="container container--wide">
+      <nav class="page-hero__breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Yashveer Labs</span></nav>
+      <p class="eyebrow eyebrow--light" data-reveal>Engineering credit</p>
+      <h1>Yashveer Labs</h1>
+      <p class="credit-hero__intro">Yashveer Labs designed and engineered this website for Prominence Football Academy, working end to end from the first wireframe through deployment. The build was held to a specific brief: load quickly on a parent's phone in Vikaspuri over an ordinary mobile connection, pass Core Web Vitals without shortcuts, stay usable for anyone navigating by keyboard or screen reader, carry structured data that helps search engines and AI answer tools describe the academy correctly, and keep running for years without needing a rebuild.</p>
+      <div class="credit-hero__meta">
+        <span>Founded by Yashveer Singh</span>
+        <span>Software &amp; AI Engineering Studio</span>
+        <span>yashveerlabs.com</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== ABOUT -->
+  <section class="section bg-ivory credit-section" aria-labelledby="about-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>About the studio</p>
+        <h2 id="about-h">About Yashveer Labs</h2>
+      </div>
+      <div class="credit-prose">
+        <p>Yashveer Labs is a software engineering studio founded by Yashveer Singh. The studio designs and builds websites, web applications and AI-powered products, usually for small businesses, founders and teams who need something built properly the first time rather than patched together from templates.</p>
+        <p>The work is deliberately narrow in scope: front-end and full stack engineering, performance optimization, technical SEO and, increasingly, AI-assisted automation for the kinds of repetitive tasks that quietly eat a business's time. Design and development are treated as one discipline, not two handoffs — the person who designs the interface is also the person who has to make it fast, accessible and maintainable in production.</p>
+        <p>This particular project — the website for Prominence Football Academy, a youth football academy in Vikaspuri, West Delhi — is one example of that work: a static, framework-free site built for speed and longevity rather than for the sake of using the newest tooling available.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== PHILOSOPHY -->
+  <section class="section bg-cloud credit-section" aria-labelledby="phil-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>How decisions get made</p>
+        <h2 id="phil-h">Engineering philosophy</h2>
+      </div>
+      <div class="credit-prose">
+        <p>Software should be judged by whether it keeps working, not by how impressive it looks in a demo. That's the starting point for every project Yashveer Labs takes on: pick the simplest technology that genuinely fits the problem, avoid dependencies that aren't earning their place, and write code a stranger could debug at 2am without a walkthrough.</p>
+        <p>Most client websites don't need a JavaScript framework, a database, or a build system with forty plugins. They need to load fast, look right on every device, rank honestly in search results, and stay easy to update for years without anyone having to relearn the codebase. Complexity is a cost, not a feature — it gets added only when the problem actually demands it, and removed the moment it stops paying for itself.</p>
+        <p>That bias toward simplicity doesn't mean avoiding modern tools. It means choosing them deliberately: React or Next.js when an application genuinely needs client-side interactivity and routing, plain HTML and CSS when it doesn't, and AI tooling where it removes real friction rather than where it's fashionable to mention.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== HOW BUILT -->
+  <section class="section bg-ivory credit-section" aria-labelledby="build-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Under the hood</p>
+        <h2 id="build-h">How this site was built</h2>
+      </div>
+      <div class="credit-prose">
+        <p>This website is hand-written HTML, CSS and vanilla JavaScript — no React, no build-time framework, no client-side router. That choice was intentional: an academy's marketing site changes a handful of times a year, gets updated by non-developers between projects, and has to load instantly on a parent's phone over patchy mobile data. A framework would add weight without adding value.</p>
+        <p>What it does have is a proper asset pipeline. Source photography and fonts are processed through a Node and Python toolchain that generates responsive image sets in modern formats, subsets fonts to the characters actually used, and produces the blurred placeholders that let images fade in smoothly instead of causing layout shift. Motion is handled with GSAP and Lenis for smooth scrolling, applied sparingly and only where it clarifies rather than decorates.</p>
+        <p>The site is deployed to both Vercel and GitHub Pages from the same static output, with structured data (Schema.org JSON-LD), a sitemap, canonical tags and Open Graph metadata written by hand on every page rather than generated generically. Nothing here is templated boilerplate — every page was built for this academy specifically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== STANDARDS / PERFORMANCE / A11Y / SEO -->
+  <section class="section bg-cloud credit-section" aria-labelledby="standards-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>What every project is held to</p>
+        <h2 id="standards-h">Development standards</h2>
+        <p>The same baseline applies whether a project is a five-page static site or a full application — these aren't aspirational, they're the minimum bar before anything ships.</p>
+      </div>
+      <div class="credit-grid" data-reveal>
+        <div>
+          <h3>Semantic HTML first</h3>
+          <p>Markup describes what content is, not just how it looks — headings, landmarks and lists used correctly before a single class name is written.</p>
+        </div>
+        <div>
+          <h3>Performance as a requirement</h3>
+          <p>Images ship in modern formats at the right size for the viewport, fonts are subset and preloaded, and nothing render-blocking sits between a visitor and the content they came for.</p>
+        </div>
+        <div>
+          <h3>Accessibility, not an afterthought</h3>
+          <p>Keyboard navigation, visible focus states, sufficient color contrast, skip links and ARIA landmarks are part of the build from the first commit, not a pass at the end.</p>
+        </div>
+        <div>
+          <h3>Technical SEO by default</h3>
+          <p>Canonical URLs, structured data, descriptive meta tags and a clean heading hierarchy are written for every page, not bolted on after launch.</p>
+        </div>
+        <div>
+          <h3>No dead weight</h3>
+          <p>Every dependency has to justify its bytes. If a feature can be built in plain CSS or a few lines of JavaScript, it doesn't need a library.</p>
+        </div>
+        <div>
+          <h3>Code a stranger can read</h3>
+          <p>Consistent structure and honest naming over cleverness — the next person to touch the code (often the client's own team) should be able to find their way around it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== PERFORMANCE PRINCIPLES -->
+  <section class="section bg-ivory credit-section" aria-labelledby="perf-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Speed is a feature</p>
+        <h2 id="perf-h">Performance principles</h2>
+      </div>
+      <div class="credit-prose">
+        <p>A slow website costs a business real visitors, and it costs more of them on mobile networks than most owners realize. The approach here is to treat performance budgets the way a structural engineer treats load limits: as constraints decided before the design work starts, not measured and apologized for afterward.</p>
+        <p>In practice that means serving images in AVIF and WebP at multiple resolutions with correct <code>sizes</code> and <code>srcset</code> attributes, preloading the assets that matter for the first paint, deferring everything that doesn't, and keeping the JavaScript payload small enough that it parses and executes before a visitor gets impatient. The goal is a site that feels instant on a mid-range phone on a 4G connection, not just on a developer's fibre connection and a new laptop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== ACCESSIBILITY -->
+  <section class="section bg-cloud credit-section" aria-labelledby="a11y-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Built for every visitor</p>
+        <h2 id="a11y-h">Accessibility commitment</h2>
+      </div>
+      <div class="credit-prose">
+        <p>Accessibility isn't a checklist run once before launch — it's a set of habits: labeling interactive elements properly, keeping color contrast readable in direct sunlight and low light alike, making sure every action available to a mouse is also available to a keyboard, and testing with a screen reader often enough to catch problems before a real visitor does.</p>
+        <p>This matters for a youth academy site as much as it does for any other business: parents booking a trial for their child shouldn't be blocked by a site that only works for people who can see a screen clearly and use a mouse precisely. Good accessibility work is invisible when it's done well — it just means the site works for more people than it otherwise would.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== SEO/AEO/GEO -->
+  <section class="section bg-ivory credit-section" aria-labelledby="seo-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Being found, correctly</p>
+        <h2 id="seo-h">SEO, AEO and technical quality</h2>
+      </div>
+      <div class="credit-prose">
+        <p>Search visibility is treated as an engineering concern, not a marketing add-on applied after the fact. That means clean URL structures, one clear canonical per page, meaningful title and description tags written for humans first, a logical heading hierarchy, and Schema.org structured data that accurately describes what a page actually contains — a sports academy, a person, an organization, a page of frequently asked questions — rather than data stuffed in purely to game a rich-result snippet.</p>
+        <p>The same discipline extends to how pages are written for answer engines: AI Overviews, ChatGPT, Perplexity, Copilot and similar tools increasingly summarize a page rather than sending a visitor to click through it. Writing clearly, answering the actual question a visitor or a crawler has, and avoiding keyword-stuffed filler helps a page perform well for a human reader and for an AI system reading it on that reader's behalf — because in both cases, genuinely useful content wins over content optimized purely for algorithms.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== TECHNOLOGIES / INDUSTRIES -->
+  <section class="section bg-cloud credit-section" aria-labelledby="tech-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Toolkit</p>
+        <h2 id="tech-h">Technologies used</h2>
+        <p>The stack changes based on what a project actually needs. Across recent work, that has included:</p>
+      </div>
+      <div class="credit-prose">
+        <ul>
+          <li>HTML5, CSS3 and vanilla JavaScript for content-driven, framework-free sites like this one</li>
+          <li>React and Next.js for applications that need client-side interactivity, routing or server rendering</li>
+          <li>Node.js and Python for build tooling, asset pipelines and backend services</li>
+          <li>GSAP, Lenis and native CSS for motion and smooth-scroll interactions, used sparingly</li>
+          <li>AI SDKs and automation tooling for AI-assisted features and internal workflow automation</li>
+          <li>Vercel and GitHub Pages for hosting, with Git-based deployment workflows</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-ivory credit-section" aria-labelledby="ind-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Who this work has served</p>
+        <h2 id="ind-h">Industries worked with</h2>
+      </div>
+      <div class="credit-prose">
+        <p>Projects have spanned local and grassroots businesses like sports academies and coaching centres, education and tutoring services, health and wellness practices, professional service firms, and early-stage software products building their first customer-facing application. The common thread isn't the industry — it's that each of these businesses needed a website or application that actually reflected the quality of what they do, built by someone who would still be reachable a year after launch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== WHY THIS WAY -->
+  <section class="section bg-cloud credit-section" aria-labelledby="why-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>The reasoning behind the build</p>
+        <h2 id="why-h">Why this website was built this way</h2>
+      </div>
+      <div class="credit-prose">
+        <p>Prominence Football Academy is a grassroots operation — a real training ground, a small coaching staff, and families who mostly find the academy through word of mouth, Instagram, or a search on their phone while deciding where to enrol their child. A heavy, framework-driven website with a database and a content management system would have solved problems this project doesn't have, at the cost of slower load times and a more fragile system for a team without in-house developers.</p>
+        <p>So the site was built as static HTML: fast by default, cheap to host, resilient to the kind of things that break more complex systems — expired dependencies, broken plugin updates, a forgotten database backup. Content that changes rarely, like program fees or the academy's story, lives directly in the markup where it's easy to find and edit. The result is a site that a coach or academy owner can hand off to any future developer without inheriting a tangle of framework-specific decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== MAINTENANCE -->
+  <section class="section bg-ivory credit-section" aria-labelledby="maint-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>After launch</p>
+        <h2 id="maint-h">Long-term maintenance philosophy</h2>
+      </div>
+      <div class="credit-prose">
+        <p>A website's real cost isn't the day it launches — it's every day after, when dependencies age, browsers change their rendering behavior, and a business's needs evolve. The projects Yashveer Labs builds are designed to need as little ongoing maintenance as possible: fewer dependencies mean fewer things that can break silently, and static-first architecture means there's no server to patch or database to keep secure.</p>
+        <p>Where a client wants ongoing support — content updates, seasonal redesign passes, new features — that's handled directly rather than through a support ticket queue. Where they don't, the goal is a codebase clear enough that any competent developer, not just the original one, can pick it up years later and understand it within an afternoon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== FAQ -->
+  <section class="section bg-cloud credit-section" aria-labelledby="faq-h">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--center" data-reveal>Common questions</p>
+        <h2 id="faq-h">Frequently asked questions</h2>
+      </div>
+      <div class="faq" data-reveal>
+        <div class="faq__item">
+          <button class="faq__q" aria-controls="cfaq1"><span>Who designed and built this website?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__a" id="cfaq1"><div class="faq__a-inner">This website was designed and developed by Yashveer Labs, a software engineering studio founded by Yashveer Singh. The academy's team supplied the content, photography and brand direction; Yashveer Labs handled the design system, front-end engineering, performance work and technical SEO.</div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-controls="cfaq2"><span>What is Yashveer Labs?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__a" id="cfaq2"><div class="faq__a-inner">Yashveer Labs is a software engineering studio that builds websites, web applications and AI-powered products for small businesses, founders and teams. The work spans front-end engineering, full stack development, performance optimization and technical SEO.</div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-controls="cfaq3"><span>What technology was this site built with?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__a" id="cfaq3"><div class="faq__a-inner">This particular site is hand-written HTML, CSS and vanilla JavaScript with no front-end framework, paired with a custom Node and Python asset pipeline for responsive image and font generation. Other Yashveer Labs projects use React, Next.js or other stacks depending on what the project actually needs.</div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-controls="cfaq4"><span>Is Yashveer Labs available for new projects?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__a" id="cfaq4"><div class="faq__a-inner">Yes. Yashveer Labs takes on a limited number of web development, AI application and technical SEO projects at a time. Details and contact information are available at yashveerlabs.com and through the professional profiles linked below.</div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-controls="cfaq5"><span>Does Yashveer Labs only build sports or academy websites?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__a" id="cfaq5"><div class="faq__a-inner">No. This project happens to be a youth football academy, but Yashveer Labs works across industries — local businesses, education, health and wellness, professional services and early-stage software products among them.</div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-controls="cfaq6"><span>Why is there a dedicated Yashveer Labs page instead of just a footer line?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__a" id="cfaq6"><div class="faq__a-inner">A footer line alone can't explain how a site was actually built, what standards it was held to, or who stands behind it. This page exists so that anyone curious — a visitor, another developer, or a future client — can see the real reasoning and craftsmanship behind the build, not just a name.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== CONTACT / PROFILES -->
+  <section class="section bg-ivory credit-section" aria-labelledby="contact-h">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Get in touch</p>
+        <h2 id="contact-h">Contact and professional profiles</h2>
+        <p>For questions about this website, or to discuss a new project, reach Yashveer Labs through any of the profiles below or at yashveerlabs.com.</p>
+      </div>
+      <nav class="credit-profiles" aria-label="Yashveer Labs professional profiles">
+        <a href="https://yashveerlabs.com" target="_blank" rel="me noopener noreferrer">Website</a>
+        <a href="https://linkedin.com/in/yashveerlabs" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/yashveerlabs" target="_blank" rel="me noopener noreferrer">GitHub</a>
+        <a href="https://youtube.com/@yashveerlabs" target="_blank" rel="me noopener noreferrer">YouTube</a>
+        <a href="https://instagram.com/yashveerlabs" target="_blank" rel="me noopener noreferrer">Instagram</a>
+        <a href="https://x.com/yashveerlabs" target="_blank" rel="me noopener noreferrer">X (Twitter)</a>
+      </nav>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================================================== FOOTER -->
+<footer class="footer">
+  <div class="footer__glow" aria-hidden="true"></div>
+  <div class="container container--wide">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="brand" aria-label="Prominence Football Academy — home">
+          <img class="brand__crest" src="assets/img/logo.webp" alt="" width="46" height="46">
+          <span class="brand__text"><span class="brand__name">Prominence</span><span class="brand__sub">Football Academy</span></span>
+        </a>
+        <p class="footer__tagline">Develop. Discipline. Dominate.</p>
+        <p class="footer__desc">A grassroots youth football academy in Vikaspuri, West Delhi — building more than players. We build leaders.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/prominencefootballacademy" aria-label="Instagram" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/prominencefootballacademy" aria-label="Facebook" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.5-3H14V4.5c0-.9.3-1.5 1.6-1.5H18V.3C17.6.2 16.5 0 15.3 0 12.7 0 11 1.6 11 4.4V6H8v3h3v9h3z"/></svg></a>
+          <a href="https://www.youtube.com/@prominencefootballacademy" aria-label="YouTube" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5c-.2-1.5-.8-2.5-2.4-2.7C18.5 4.5 12 4.5 12 4.5s-6.5 0-8.6.3C1.8 5 1.2 6 1 7.5.8 9 .8 12 .8 12s0 3 .2 4.5c.2 1.5.8 2.5 2.4 2.7 2.1.3 8.6.3 8.6.3s6.5 0 8.6-.3c1.6-.2 2.2-1.2 2.4-2.7.2-1.5.2-4.5.2-4.5s0-3-.2-4.5zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="programs.html">Programs &amp; Fees</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Programs</h4>
+        <div class="footer__links">
+          <a href="programs.html">Little Champs · 5–9</a>
+          <a href="programs.html">Rising Stars · 10–14</a>
+          <a href="programs.html">Elite Squad · 15–17</a>
+          <a href="contact.html">Free Trial</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Visit &amp; Contact</h4>
+        <ul class="footer__contact">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Holy Innocents Public School, Vikaspuri, New Delhi — 110018</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919599208864">+91 95992 08864</a></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@prominencefa.in">info@prominencefa.in</a></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon–Sat early mornings · Sun 7:00 AM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Prominence Football Academy. All rights reserved.</span>
+      <span>Vikaspuri · Janakpuri · Uttam Nagar · Dwarka</span>
+      <span>Designed and developed by <a href="yashveer-labs.html" style="color:var(--gold-bright);font-weight:600">Yashveer Labs</a></span>
+    </div>
+    <div class="footer__wordmark" aria-hidden="true" data-reveal="scale">Prominence</div>
+  </div>
+</footer>
+
+<script src="assets/js/gsap.min.js" defer></script>
+<script src="assets/js/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

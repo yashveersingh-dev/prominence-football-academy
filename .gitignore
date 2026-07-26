@@ -1,0 +1,17 @@
+# Dependencies (regenerate with: cd build-tools && npm install)
+node_modules/
+build-tools/node_modules/
+
+# Build/QA artifacts
+build-tools/shots/
+*.log
+npm-debug.log*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+.vercel
